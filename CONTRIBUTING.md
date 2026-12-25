@@ -71,7 +71,7 @@ The browser tests build the production site and serve it on `127.0.0.1:4179`; th
 
 Roadmap content lives in `src/data/roadmapData.js`. Keep topic IDs stable because shared topic URLs use them. The atlas searches existing content without changing it, and its branch lines represent categories rather than prerequisites.
 
-Pull requests run all checks, including on documentation-only changes. New commits cancel obsolete Pages validation and CodeQL runs for the same pull request, without blocking or canceling other pull requests or production deployments. Push and manual Pages deployments remain serialized and non-interruptible. Push and scheduled CodeQL scans remain independent and analyze both configured languages.
+Pull requests run all checks, except when they change only Markdown. New commits cancel obsolete Pages validation and CodeQL runs for the same pull request, without blocking or canceling other pull requests or production deployments. Push and manual Pages deployments remain serialized and non-interruptible. Push and scheduled CodeQL scans remain independent and analyze both configured languages.
 
 ## Code Style
 

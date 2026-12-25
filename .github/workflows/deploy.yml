@@ -4,10 +4,12 @@ on:
   # Runs on pushes targeting the default branch
   push:
     branches: ["main"]
+    paths-ignore: ['**/*.md']
 
   # Validates the production build before changes reach the default branch
   pull_request:
     branches: ["main"]
+    paths-ignore: ['**/*.md']
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
